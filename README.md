@@ -23,7 +23,7 @@ An interactive demo of SWITCHBOARD, the operator's board over the CLS-1000 syste
 | [`sample-brief.html`](sample-brief.html) | Sample Brief: the archived April 24, 2026 SPEC-1 daily brief (a real cycle's output, kept as the reference example of the house format). Source: [`samples/spec1-brief-2026-04-24.md`](samples/spec1-brief-2026-04-24.md) |
 | [`penfield.html`](penfield.html) | Penfield Desk: what happens next. Fleet Control (which engines run), the triage queue by tier, the needs-primary-source queue, the editorial desk with its five sign-off checks, and Publish & Deploy |
 | [`mcp.html`](mcp.html) | MCP Console: the tools SPEC-1 exposes to Claude |
-| [`citizen.html`](citizen.html) | Citizen Cognisance: a map of documented ties in Portland's political ecosystem |
+| [`citizen.html`](citizen.html) | Citizen Cognisance: a sample map of a made-up city's politics. Every person, place and signal on it is invented |
 
 The logo gallery's accent color defaults to signal orange (`#F26A1B`). Use its swatches to switch colors, or add `?accent=<hex>` to the gallery or any page under `brand/`, e.g. `brand/switchboard.html?accent=3FB6A8`.
 
