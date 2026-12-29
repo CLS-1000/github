@@ -160,7 +160,7 @@ footer{padding:16px 20px;color:var(--dim);font:12px var(--mono);border-top:1px s
     {group:"Engines", name:"Esoteric Philosophy", desk:"Esoteric", run:false, note:"Needs editor-supplied movements and their own public pages."},
     {group:"Engines", name:"CT Mapper", desk:"Disinfo", run:false, note:"Reads a moby-dork harvest manifest; run it after a Moby batch."},
     {group:"Importers", name:"[spec-1]", desk:"Disinfo", run:true},
-    {group:"Importers", name:"[pdx-1i]", desk:"Civic", run:true},
+    {group:"Importers", name:"[Portland Records]", desk:"Civic", run:true},
     {group:"Importers", name:"[proc_track]", desk:"Civic", run:true},
     {group:"Importers", name:"[gatepost]", desk:"Civic", run:true},
     {group:"Importers", name:"[lead_hunter]", desk:"Investigations", run:true},
@@ -174,7 +174,7 @@ footer{padding:16px 20px;color:var(--dim);font:12px var(--mono);border-top:1px s
   let LEADS = [
     {id:"L-2091", q:"Which Oregon agencies have missed the open-data inventory deadline set by SB 1530?", from:"[proc_track]", score:0.81, tier:"llm_verified",
      prompt:"Pull each covered agency's published dataset inventory and compare it to the SB 1530 deadline. List agencies with no inventory, with the agency page as the source."},
-    {id:"L-2088", q:"Did Portland's shelter-siting hearing change the adopted site list?", from:"[pdx-1i]", score:0.74, tier:"llm_verified",
+    {id:"L-2088", q:"Did Portland's shelter-siting hearing change the adopted site list?", from:"[Portland Records]", score:0.74, tier:"llm_verified",
      prompt:"Compare the site list in the interim committee packet with the list adopted afterward. Cite both documents and note any site added or dropped."},
     {id:"L-2086", q:"Federal grant awards to Oregon counties rose sharply this quarter.", from:"Federal Civic", score:0.69, tier:"rule_based",
      prompt:"Check the award totals against the prior four quarters in USAspending before treating the rise as real."},
